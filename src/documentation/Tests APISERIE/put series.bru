@@ -1,0 +1,49 @@
+meta {
+  name: put series
+  type: http
+  seq: 11
+}
+
+put {
+  url: http://localhost:8080/series/6
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+  "nom": "Snowfall",
+  "lienImage": "",
+  "vo": "anglais",
+  "premise": "Excuse My French",
+  "genres": [
+  {
+  "id":1,
+  "nom": "Drame"
+  },
+  {
+  "id":2,
+  "nom": "Crime"
+  }
+  ],
+  "saisons": [
+  {
+  "num": 1,
+  "nom": "Saison 1",
+  "annee": 2017,
+  "nombreEpisode": 10
+  },
+  {
+  "num": 2,
+  "nom": "Saison 2",
+  "annee": 2023,
+  "nombreEpisode": 10
+  }
+  ]
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
